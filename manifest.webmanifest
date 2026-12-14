@@ -1,0 +1,13 @@
+{
+  "name": "Study Sanctum",
+  "short_name": "Sanctum",
+  "description": "A quiet, focused space for planning and progress.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#09130f",
+  "theme_color": "#0b1712",
+  "icons": [
+    {"src":"./icons/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
